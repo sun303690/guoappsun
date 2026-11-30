@@ -1,0 +1,288 @@
+{
+  "format": "duanju-custom-sources",
+  "version": 1,
+  "count": 15,
+  "sites": [
+    {
+      "name": "91md传媒",
+      "url": "https://www.91md.me",
+      "rule": {
+        "主页url": "https://www.91md.me",
+        "分类": "麻豆视频$1#天美传媒$3#蜜桃传媒$4#皇家华人$5#星空传媒$6#精东影业$7#海角社区$8#91制片厂$2#91视频$25#乌鸦传媒$10#兔子先生$20#杏吧原创$21#玩偶姐姐$22#mini传媒$23#大象传媒$24#糖心Vlog$27#性视界$30#PsychoPorn$26#成人头条$9",
+        "分类url": "https://www.91md.me/index.php/vod/type/id/{cateId}/page/{catePg}.html",
+        "图片": "src=\"&&\"",
+        "封面": "detail-pic fn-left\"><img src=\"&&\"",
+        "搜索url": "https://www.91md.me/index.php/vod/search.html?wd={wd}",
+        "播放列表": "@@@",
+        "播放数组": "\"flag\":\"play\"&&\"id\":\"",
+        "播放标题": "正片",
+        "播放链接": "\"link\":\"&&\"",
+        "数组": "class=\"img\"&&</li>",
+        "标题": "title=\"&&\"",
+        "请求头": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "跳转播放链接": "},\"url\":\"&&\"",
+        "链接": "href=\"&&\""
+      }
+    },
+    {
+      "name": "91porna",
+      "url": "https://91porna.com",
+      "rule": {
+        "主页url": "https://91porna.com",
+        "分类": "最近更新$new_update#当前最热$now_hot#本月最热$now_month_hot#每月最热$month_hot#91原创$original#高清$hd#10分钟以上$ten_minutes#20分钟以上$twenty_minutes#本月收藏$now_month_collect#本月讨论$now_month_comment#收藏最多$max_collect",
+        "分类url": "https://91porna.com/comic/index/video?category={cateId}&page={catePg}",
+        "图片": "data-src=\"&&\"",
+        "封面": "\"poster\":\"&&\"[替换:\\/>>/]||og:image\" content=\"&&\"[替换:expose.eisees.com>>pic.drleao.cn]",
+        "影片名称": "og:title\" content=\"&&\"[替换: A片>>]",
+        "搜索url": "https://91porna.com/comic/index/search?keyword={wd}",
+        "播放数组": "data-video=\"&&\"",
+        "播放标题": "正片",
+        "播放链接": "'https://91porna.com/api/videos/'+&&+'/playback;post;'",
+        "数组": "class=\"video-item\"&&</li>",
+        "标题": "alt=\"&&\"",
+        "简介": "og:description\" content=\"&&\"",
+        "请求头": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "跳转播放链接": "j:data.streams.main",
+        "链接": "href=\"&&\""
+      }
+    },
+    {
+      "name": "Jable",
+      "url": "https://fs1.app",
+      "rule": {
+        "主页url": "https://fs1.app",
+        "分类": "最新$latest-updates#主奴調教$categories/bdsm#直接開啪$categories/sex-only#中文字幕$categories/chinese-subtitle#凌辱快感$categories/insult#制服誘惑$categories/uniform#角色劇情$categories/roleplay#盜攝偷拍$categories/private-cam#無碼解放$categories/uncensored#男友視角$categories/pov#多P群交$categories/groupsex#絲襪美腿$categories/pantyhose#女同歡愉$categories/lesbian",
+        "分类url": "https://fs1.app/{cateId}/{catePg}/",
+        "图片": "p:div.img-box img[data-src]",
+        "搜索url": "https://fs1.app/search/{wd}/",
+        "播放数组": "var hlsUrl&&var tagUrl",
+        "播放标题": "正片",
+        "播放链接": "= '&&';",
+        "数组": "p:div.video-img-box",
+        "标题": "p:h6.title a",
+        "请求头": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "链接": "p:h6.title a[href]"
+      }
+    },
+    {
+      "name": "MissAV",
+      "url": "https://missav.live/en",
+      "rule": {
+        "主页url": "https://missav.live/en",
+        "分类": "新片$new#最新发布$release#中文字幕$chinese-subtitle#英文字幕$english-subtitle#无码流出$uncensored-leak#FC2$fc2",
+        "分类url": "https://missav.live/en/{cateId}?page={catePg}",
+        "副标题": "bg-opacity-75\">&&</span>",
+        "图片": "'https://wsrv.nl/?url='+lozad w-full\"*data-src=\"&&\"",
+        "封面": "'https://wsrv.nl/?url='+og:image\" content=\"&&\"",
+        "搜索url": "https://missav.live/en/search/{wd}",
+        "播放数组": "'正片$https://surrit.com'+surrit.com&&seek+'playlist.m3u8'",
+        "数组": "class=\"thumbnail group\"&&class=\"thumbnail group\"",
+        "标题": "truncate\">&&</a>&&>&&",
+        "请求头": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "name": "Porn87",
+      "url": "https://porn87.com",
+      "rule": {
+        "主页url": "https://porn87.com",
+        "分类": "最新$createtime#最近浏览$recent_views",
+        "分类url": "https://porn87.com/main/tag?lineup={cateId}&page={catePg}",
+        "图片": "video_thumbnail\" src=\"&&\"",
+        "搜索url": "https://porn87.com/main/search?name={wd}&page={catePg}",
+        "播放数组": "id=\"my-video\"&&</video>",
+        "播放标题": "正片",
+        "播放链接": "src=\"&&\"",
+        "数组": "href=\"/main/html?id=&&class=\"chunk\"",
+        "标题": "margin-top:4px;\">&&</span>",
+        "请求头": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "链接": "'/main/embed?id='+&&\""
+      }
+    },
+    {
+      "name": "QinAV",
+      "url": "https://www.qinav.com",
+      "rule": {
+        "主页url": "https://www.qinav.com",
+        "分类": "亚洲情色$1#国产主播$2#国产自拍$3#无码专区$4#欧美性爱$5#熟女人妻$6#强奸乱伦$7#巨乳美乳$8#中文字幕$9#制服诱惑$10#女同性恋$11#卡通动画$12#视频伦理$13#少女萝莉$14#重口色情$15#福利姬$33",
+        "分类url": "https://www.qinav.com/site/5/{cateId}-{catePg}.html",
+        "图片": "img=\"&&\"",
+        "搜索url": "https://www.qinav.com/?module=tags&action=keyword;post;keyword={wd}",
+        "播放数组": "id=\"video\"&&</iframe>",
+        "播放标题": "正片",
+        "播放链接": "src=\"&&\"[替换:/embed/>>https://www.qinav.com/embed/]",
+        "数组": "<ul>&&</ul>",
+        "标题": "<li class=\"title\">&&</li>",
+        "请求头": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6 Mobile/15E148 Safari/604.1",
+        "跳转播放链接": "const url = '&&'",
+        "链接": "href=\"&&\""
+      }
+    },
+    {
+      "name": "supjav",
+      "url": "https://supjav.blog",
+      "rule": {
+        "主页url": "https://supjav.blog",
+        "分类": "最新$0#无码$uncensored#无码破解$uncensored-leaked#有码$censored#中文字幕$chinese#素人$amateur",
+        "分类url": "https://supjav.blog/{cateId}?page={catePg}",
+        "图片": "src=\"&&\"[替换:poster.jpg>>thumb.jpg]||data-src=\"&&\"[替换:poster.jpg>>thumb.jpg]||src='&&'[替换:poster.jpg>>thumb.jpg]",
+        "封面": "og:image\" content=\"&&\"",
+        "搜索url": "https://supjav.blog/search?keyword={wd}",
+        "播放数组": "id=\"player\"&&</iframe>",
+        "播放标题": "正片",
+        "播放链接": "src=\"&&\"",
+        "数组": "p:div.box-item",
+        "标题": "p:div.detail a",
+        "请求头": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6 Mobile/15E148 Safari/604.1",
+        "跳转播放链接": "\"m3u8\":\"&&\"[替换:\\u0026>>&#\\/>>/]",
+        "链接": "p:div.thumb a[href]"
+      }
+    },
+    {
+      "name": "xvideos",
+      "url": "https://www.xvideos.com",
+      "rule": {
+        "主页url": "https://www.xvideos.com",
+        "分类": "Amateur$Amateur-65#Asian$Asian_Woman-32#Anal$Anal-12#Big Tits$Big_Tits-23#Blowjob$Blowjob-15#Creampie$Creampie-40#Lesbian$Lesbian-26#Milf$Milf-19#Teen$Teen-13#Ass$Ass-14#BBW$bbw-51#Latina$Latina-16#Mature$Mature-38#Stockings$Stockings-28#Squirt$Squinting-56#Solo$Solo_and_Masturbation-33#Lingerie$Lingerie-83#Cuckold$Cuckold-237",
+        "分类url": "https://www.xvideos.com/c/{cateId}/{catePg}",
+        "图片": "data-src=\"&&\"",
+        "封面": "og:image\" content=\"&&\"",
+        "搜索url": "https://www.xvideos.com/?k={wd}&p={catePg}",
+        "播放数组": "html5player.setVideoHLS(&&);",
+        "播放标题": "正片",
+        "播放链接": "'&&'",
+        "数组": "class=\"frame-block thumb-block&&<p class=\"metadata\">",
+        "标题": "title=\"&&\"",
+        "请求头": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "链接": "<p class=\"title\"><a href=\"&&\"[替换:/58785751/0/>>/]"
+      }
+    },
+    {
+      "name": "X短剧",
+      "url": "https://x-duanju.com",
+      "rule": {
+        "主页url": "https://x-duanju.com",
+        "分类": "校园$xiao-yuan#职场$zhi-chang#乱伦$luan-lun#同人$tong-ren#仙侠玄幻$xuan-huan#人妻$ren-qi#长辈$zhang-bei#古风$gu-feng#穿越重生$chuan-yue#偷情$tou-qing#NTR$ntr#凌辱$ling-ru#后宫$hou-gong#调教$tiao-jiao",
+        "分类url": "https://x-duanju.com/fenlei/{cateId}/{catePg}",
+        "副标题": "class=\"eps\">&&</em>",
+        "图片": "img src=\"&&\"[替换:/tu/>>https://x-duanju.com/tu/]",
+        "封面": "img src=\"&&\"[替换:/tu/>>https://x-duanju.com/tu/]",
+        "影片名称": "class=\"jd-title\">&&</h1>",
+        "搜索url": "https://x-duanju.com/sousuo?q={wd}",
+        "播放数组": "class=\"eps-grid eps-main\">&&</ol>",
+        "播放标题": "title=\"&&\"",
+        "播放链接": "href=\"&&\"",
+        "数组": "class=\"card\"&&</li>",
+        "标题": "alt=\"&&\"",
+        "简介": "name=\"description\" content=\"&&\"",
+        "规则名": "X短剧",
+        "请求头": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "跳转播放链接": "data-src=\"&&\"[替换:/bf/>>https://x-duanju.com/bf/]",
+        "链接": "href=\"&&\""
+      }
+    },
+    {
+      "name": "九色",
+      "url": "https://91porny.com",
+      "rule": {
+        "主页url": "https://91porny.com",
+        "分类": "精品$vod#视频$video#视频二$videos#SWAG$swag#麻豆$madou",
+        "分类url": "https://91porny.com/{cateId}?page={catePg}",
+        "图片": "background-image: url('&&')",
+        "封面": "og:image:secure_url\" content=\"&&\"||og:image\" content=\"&&\"[替换:http://>>https://]",
+        "影片名称": "og:title\" content=\"&&\"",
+        "搜索url": "https://91porny.com/search?keywords={wd}&page={catePg}",
+        "播放数组": "<video id=\"video-play\"&&</video>",
+        "播放标题": "正片",
+        "播放链接": "data-src=\"&&\"[替换:&amp;>>&]",
+        "数组": "class=\"video-elem\">&&次播放",
+        "标题": "mt-2 mb-1\" href=\"&&</a>&&\">&&",
+        "简介": "og:description\" content=\"&&\"",
+        "请求头": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6 Mobile/15E148 Safari/604.1",
+        "链接": "<a target=\"_self\" class=\"display d-block\" href=\"&&\">"
+      }
+    },
+    {
+      "name": "夜社AI",
+      "url": "https://yesheai.com",
+      "rule": {
+        "主页url": "https://yesheai.com",
+        "分类": "成人短剧$1#国产短剧$3#海外短剧$4#AI漫剧$16#日韩动漫$8#欧美动漫$9#港台动漫$10#其他海外$11#动作战争$26#喜剧爱情$27#科幻惊悚$28#剧情伦理$29#影视解说$5#国产网剧$22#港台网剧$23#日韩网剧$24#欧美网剧$25#港台综艺$13#日韩综艺$14#欧美综艺$15",
+        "分类url": "https://yesheai.com/filter/{cateId}/page/{catePg}.html",
+        "副标题": "p:div.module-item-pic div.time",
+        "图片": "p:div.module-item-pic img[src]",
+        "封面": "p:div.module-item-pic img[src]",
+        "影片名称": "p:h2.ys-web-detail__ep-title",
+        "搜索url": "https://yesheai.com/vod/search/wd/{wd}.html",
+        "播放数组": "p:div.ys-web-detail__ep-grid a",
+        "播放标题": "p:a",
+        "播放链接": "p:a[href]",
+        "数组": "p:a.module-poster-item",
+        "标题": "p:div.module-poster-item-title",
+        "简介": "p:div.module-poster-item-intro",
+        "规则名": "夜社",
+        "请求头": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "跳转播放链接": "},\"url\":\"&&\"[替换:\\/>>/]",
+        "链接": "p:a.module-poster-item[href]"
+      }
+    },
+    {
+      "name": "正妹AV",
+      "url": "https://goodav17.com",
+      "rule": {
+        "主页url": "https://goodav17.com",
+        "分类": "OL$OL#SM$SM",
+        "分类url": "https://goodav17.com/type/{cateId}/{catePg}/",
+        "图片": "large_image='&&'[替换:https://cdn-1.ggjav.com/media/video/>>https://img-zaka.web.zaka.live/g/]||src='&&'[替换:https://cdn-1.ggjav.com/media/video/>>https://img-zaka.web.zaka.live/g/]",
+        "封面": "og:image' content='&&'[替换:https://cdn-1.ggjav.com/media/video/>>https://img-zaka.web.zaka.live/g/]",
+        "搜索url": "https://goodav17.com/search/{wd}/1/",
+        "播放数组": "video_frame'&&</iframe>",
+        "播放标题": "正片",
+        "播放链接": "src=\"&&\"",
+        "数组": "href=\"/html/&&class='movie'",
+        "标题": "alt='免費線上成人影片,免費線上A片,&&'",
+        "请求头": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "跳转播放链接": "var videoSrc = \"&&\"||video_frame' class='video_frame' src=\"&&\"",
+        "链接": "'/html/'+&&\""
+      }
+    },
+    {
+      "name": "麻豆",
+      "url": "https://madou.club",
+      "rule": {
+        "主页url": "https://madou.club",
+        "分类": "全部$0#麻豆传媒$2#麻豆番外篇$51#麻豆花絮$168#HongKongDoll$436#PsychopornTW$342#91制片厂$354#果冻传媒$85#蜜桃影像$86#天美传媒$254#皇家华人$87#兔子先生$99#星空无限传媒$283#爱豆$359#麻豆导演系列$155#大象传媒$1580#猫爪影像$309#精东影业$286#杏吧$273#乐播传媒$285#草莓$1191#抖阴$366#SA国际传媒$1161#起点传媒$1180#大鸟十八$172#小鹏奇啪行$110#女优淫娃培训营$149#淫欲游戏王$165#女神羞羞研究所$115#突袭女优家$111#情趣K歌房$127#KISS糖果屋$174",
+        "分类url": "https://madou.club/page/{catePg}/?cat={cateId}",
+        "图片": "data-src=\"&&\"",
+        "封面": "shareimage*'&&'||og:image*content=\"&&\"",
+        "搜索url": "https://madou.club/?s={wd}",
+        "播放数组": "iframe&&</iframe>",
+        "播放标题": "正片",
+        "播放链接": "src=&& frameborder",
+        "数组": "<article&&</article>",
+        "标题": "<h2>&&</h2>&&\">&&</a>",
+        "请求头": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+        "跳转播放链接": "'https://dash.madou.club'+m3u8 = '&&'+'?token='+token = \"&&\"",
+        "链接": "class=\"thumbnail\" href=\"&&\""
+      }
+    },
+    {
+      "name": "麻豆视频",
+      "url": "https://www.madou.wiki",
+      "rule": {
+        "主页url": "https://www.madou.wiki",
+        "分类": "麻豆传媒$cate12#天美传媒$cate13#糖心Vlog$cate14#蜜桃传媒$cate15#星空传媒$cate16#果冻传媒$cate17#精东影业$cate18#其他传媒$cate19#性视界$cate20#爱豆传媒$cate22#扣扣传媒$cate23#萝莉社$cate24#大象传媒$cate25#SA国际传媒$cate26#香蕉视频$cate27#ED Mosaic$cate28#葫芦影业$cate29#乌托邦$cate30#爱神传媒$cate31#抖阴$cate32#映秀传媒$cate33#杏吧原版$cate34#AV大全$cate37#日本AV解说$cate38#素人AV$cate39#粉嫩福利姬$cate3#精品探花$cate5#UP主原创专区$cate9#UP精选乱伦$cate10#OnlyFans$cate62#日本动漫$cate64#3D动漫$cate65#全部$cate59",
+        "分类url": "https://www.madou.wiki/category/{cateId}/{catePg}/",
+        "图片": "data-cover=\"&&\"",
+        "搜索url": "https://www.madou.wiki/search/{wd}/",
+        "播放数组": "data-url=\"&&\"",
+        "播放标题": "正片",
+        "播放链接": "'https://n6hh66.sxtmo.com'+&&",
+        "数组": "<article class=\"df2-card\">&&</article>",
+        "标题": "title=\"&&\"",
+        "请求头": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "链接": "href=\"&&\""
+      }
+    }
+]
+}
