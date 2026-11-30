@@ -1,0 +1,23 @@
+{
+  "id": "zhengmei",
+  "name": "正妹AV",
+  "version": "1.0.0",
+  "description": "自定义站源规则（正妹AV）",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "*.cdn-1.ggjav.com",
+    "*.goodav17.com",
+    "*.img-zaka.web.zaka.live",
+    "*.wsrv.nl",
+    "cdn-1.ggjav.com",
+    "goodav17.com",
+    "img-zaka.web.zaka.live",
+    "wsrv.nl"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "allowEmptyCatalog": true
+}

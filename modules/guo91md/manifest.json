@@ -1,0 +1,19 @@
+{
+  "id": "guo91md",
+  "name": "91md传媒",
+  "version": "1.0.0",
+  "description": "自定义站源规则（91md传媒）",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "*.91md.me",
+    "*.wsrv.nl",
+    "91md.me",
+    "wsrv.nl"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "allowEmptyCatalog": true
+}

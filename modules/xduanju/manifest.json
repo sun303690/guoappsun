@@ -1,0 +1,19 @@
+{
+  "id": "xduanju",
+  "name": "X短剧",
+  "version": "1.0.0",
+  "description": "自定义站源规则（X短剧）",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "*.wsrv.nl",
+    "*.x-duanju.com",
+    "wsrv.nl",
+    "x-duanju.com"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "allowEmptyCatalog": true
+}

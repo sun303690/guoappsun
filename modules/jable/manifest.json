@@ -1,0 +1,19 @@
+{
+  "id": "jable",
+  "name": "Jable",
+  "version": "1.0.0",
+  "description": "自定义站源规则（Jable）",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "*.fs1.app",
+    "*.wsrv.nl",
+    "fs1.app",
+    "wsrv.nl"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "allowEmptyCatalog": true
+}

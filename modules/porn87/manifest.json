@@ -1,0 +1,19 @@
+{
+  "id": "porn87",
+  "name": "Porn87",
+  "version": "1.0.0",
+  "description": "自定义站源规则（Porn87）",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "*.porn87.com",
+    "*.wsrv.nl",
+    "porn87.com",
+    "wsrv.nl"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "allowEmptyCatalog": true
+}

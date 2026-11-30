@@ -19,6 +19,7 @@ concurrency:
 
 env:
   PYTHONUTF8: '1'
+  BUNDLED_MODULES: 'modules/guo91md,modules/guo91porna,modules/jable,modules/jiuse,modules/madou,modules/madouvideo,modules/missav,modules/porn87,modules/qinav,modules/supjav,modules/xduanju,modules/xvideos,modules/yeshe,modules/zhengmei'
   GOPROXY: https://proxy.golang.org,direct
   GOSUMDB: sum.golang.org
 
@@ -74,6 +75,20 @@ jobs:
 
       - name: Flutter precache
         run: flutter precache --android
+
+      - name: 校验站源模块
+        run: |
+          set -euo pipefail
+          cd native
+          for dir in ../modules/*/; do
+            id=$(basename "$dir")
+            out=$(go run ./cmd/moduletool "$dir" "{\"action\":\"categories\",\"source\":\"$id\"}" | tail -n1)
+            echo "$id -> ${out:0:160}"
+            case "$out" in
+              *'"ok":true'*) ;;
+              *) echo "模块 $id 校验失败"; exit 1 ;;
+            esac
+          done
 
       - name: Build APK
         run: |

@@ -1,0 +1,19 @@
+{
+  "id": "guo91porna",
+  "name": "91porna",
+  "version": "1.0.0",
+  "description": "自定义站源规则（91porna）",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "*.91porna.com",
+    "*.wsrv.nl",
+    "91porna.com",
+    "wsrv.nl"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "allowEmptyCatalog": true
+}

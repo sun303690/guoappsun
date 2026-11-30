@@ -1,0 +1,19 @@
+{
+  "id": "yeshe",
+  "name": "夜社AI",
+  "version": "1.0.0",
+  "description": "自定义站源规则（夜社）",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "*.wsrv.nl",
+    "*.yesheai.com",
+    "wsrv.nl",
+    "yesheai.com"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "allowEmptyCatalog": true
+}

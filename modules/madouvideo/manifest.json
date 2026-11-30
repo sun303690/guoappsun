@@ -1,0 +1,21 @@
+{
+  "id": "madouvideo",
+  "name": "麻豆视频",
+  "version": "1.0.0",
+  "description": "自定义站源规则（麻豆视频）",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "*.madou.wiki",
+    "*.n6hh66.sxtmo.com",
+    "*.wsrv.nl",
+    "madou.wiki",
+    "n6hh66.sxtmo.com",
+    "wsrv.nl"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "allowEmptyCatalog": true
+}

@@ -1,0 +1,19 @@
+{
+  "id": "jiuse",
+  "name": "九色",
+  "version": "1.0.0",
+  "description": "自定义站源规则（九色）",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "*.91porny.com",
+    "*.wsrv.nl",
+    "91porny.com",
+    "wsrv.nl"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "allowEmptyCatalog": true
+}

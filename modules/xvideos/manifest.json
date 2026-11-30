@@ -1,0 +1,19 @@
+{
+  "id": "xvideos",
+  "name": "xvideos",
+  "version": "1.0.0",
+  "description": "自定义站源规则（xvideos）",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "*.wsrv.nl",
+    "*.xvideos.com",
+    "wsrv.nl",
+    "xvideos.com"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "allowEmptyCatalog": true
+}

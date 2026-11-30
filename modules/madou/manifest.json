@@ -1,0 +1,21 @@
+{
+  "id": "madou",
+  "name": "麻豆",
+  "version": "1.0.0",
+  "description": "自定义站源规则（麻豆）",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "*.dash.madou.club",
+    "*.madou.club",
+    "*.wsrv.nl",
+    "dash.madou.club",
+    "madou.club",
+    "wsrv.nl"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "allowEmptyCatalog": true
+}

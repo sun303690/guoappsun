@@ -1,0 +1,19 @@
+{
+  "id": "supjav",
+  "name": "supjav",
+  "version": "1.0.0",
+  "description": "自定义站源规则（supjav）",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "*.supjav.blog",
+    "*.wsrv.nl",
+    "supjav.blog",
+    "wsrv.nl"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "allowEmptyCatalog": true
+}

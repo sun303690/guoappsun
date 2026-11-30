@@ -1,0 +1,21 @@
+{
+  "id": "missav",
+  "name": "MissAV",
+  "version": "1.0.0",
+  "description": "自定义站源规则（MissAV）",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "*.missav.live",
+    "*.surrit.com",
+    "*.wsrv.nl",
+    "missav.live",
+    "surrit.com",
+    "wsrv.nl"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "allowEmptyCatalog": true
+}
